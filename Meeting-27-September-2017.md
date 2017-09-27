@@ -17,6 +17,7 @@ Time:&emsp;&emsp; 20:00-20:30
 
 ## Agenda notes:   
 Peer review session went okay
+
 GitHub set up. Contains the following:
 - Task list
 - Wiki pages for meetings minutes
