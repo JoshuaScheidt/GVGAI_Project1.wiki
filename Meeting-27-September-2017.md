@@ -24,18 +24,18 @@ GitHub set up
 Discussion of deciding on tracks
 
 Learning:
-	- work with json
-	- You get some time to train model on levels 1 and 2
-	- Play levels 3 and 4 several times for validation
-	- Q-learning
-	- Might want to use MCTS -- but not necessarily
+- work with json
+- You get some time to train model on levels 1 and 2
+- Play levels 3 and 4 several times for validation
+- Q-learning
+- Might want to use MCTS -- but not necessarily
 
 Planning:
-	- MCTS is the strongest
-		- Can be improved
+- MCTS is the strongest
+	- Can be improved
 
 Ideas: 
-	- Give high rewards to things we don't know yet: to encourage exploration
+- Give high rewards to things we don't know yet: to encourage exploration
 	
 Conclusion: 
 - Go for learning track
