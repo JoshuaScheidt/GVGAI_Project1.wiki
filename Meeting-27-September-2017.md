@@ -1,8 +1,8 @@
 # Meeting Minutes - Project Group 8 #
 
-Location:&nbsp; Sint servaasklooster, Mark's office   
-Date:&emsp;&emsp; 15 September 2017   
-Time:&emsp;&emsp; 14:00-15:00   
+Location:&nbsp; Discord   
+Date:&emsp;&emsp; 27 September 2017   
+Time:&emsp;&emsp; 20:00-20:30   
 --- 
 
 ## Attendance   
