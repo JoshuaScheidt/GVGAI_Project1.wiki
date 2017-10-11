@@ -7,4 +7,5 @@ In GVGAI-JavaClient src folder, there is the TesetLearningClient.java file. This
 Creating an agent means making a new package in the src folder and creating a class called Agent.java in this package. This class needs to extends utils.AbstractPlayer. Running is done with the oneclcikRunFromJavaClient.bat
 
 #Problems encountered so far
-:   - The path to javac needs to be set so that the bat file can compile the java code files.
+*The path to javac needs to be set so that the bat file can compile the java code files.
+*There cannot be a space in any of the file names.
