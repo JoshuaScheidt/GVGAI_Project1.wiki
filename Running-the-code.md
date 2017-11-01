@@ -6,6 +6,8 @@ Navigate to the folder where you cloned the repository and select that folder. Y
 In GVGAI-JavaClient src folder, there is the TestLearningClient.java file. This is the main place for the code so far.
 Creating an agent means making a new package in the src folder and creating a class called Agent.java in this package. This class needs to extend *utils.AbstractPlayer*. Running is done with the *oneclickRunFromJavaClient.bat*.
 
+Running so you can play yourself is done with the Test.java in the general GVGAI_Project - src - tracks - singlePlayer directory.
+
 # Problems encountered so far
 * The path to javac needs to be set so that the bat file can compile the java code files.
 * There cannot be a space in any of the file names.
