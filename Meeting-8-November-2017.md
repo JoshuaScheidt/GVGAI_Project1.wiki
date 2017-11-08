@@ -19,9 +19,6 @@ Time:&emsp;&emsp; 14:30 - 15:00
 - Can we use restricted boltzmann machines as a classifier? When all games have been classified into categories, we can train one for each category and when we receive a new game, we give the features ( yet to be selected ) into all of the machines and the ones with the lowest energy.
 - Classification of the games by hand might be hard, do you think we could use some auto-encoder or something like that could find features itself on how to classify it or classify the games itself.
 ## Agenda notes:   
-Notes meeting Kurt
-
--------------------
 Look for papers on:
 -------------------
 Functional gradient policy descent 
@@ -59,25 +56,24 @@ Possible approaches
 --------------------------------------
 Dialing back to try if it works at all
 --------------------------------------
-	- Choose number of games to collect data on
+- Choose number of games to collect data on
 		- <s,a,s',r>
-	- Need to sample from games. Many many many many many many many MANY samples from games
+- Need to sample from games. Many many many many many many many MANY samples from games
 
-	- Try making autoencoder and doing latent space on single game
-		- Keep it low-dimension
-			- 2, maybe 3
-		- Keras?
-		- Variational autoencoders? Variational Autoencoders in Keras
+- Try making autoencoder and doing latent space on single game
+	- Keep it low-dimension
+		- 2, maybe 3
+	- Keras?
+	- Variational autoencoders? Variational Autoencoders in Keras
 
-	- How to represent the state
-		- Deictic -- limit visible space to reduce state space and introduce stochasticity
-		- 
+- How to represent the state
+	- Deictic -- limit visible space to reduce state space and introduce stochasticity
 
 Learn to land the rocket game as a trial
 Taking sample apparently takes zero time, so take advantage of that
 
 ------------
-    TODO
+TODO
 ------------
 - Start collecting data
 - Try solving rocket game
