@@ -21,8 +21,8 @@ Time:&emsp;&emsp; 14:30 - 15:00
 ## Agenda notes:   
 Look for papers on:
 -------------------
-Functional gradient policy descent 
-Non-parametric policy gradient -- kurt's name on it
+- Functional gradient policy descent
+- Non-parametric policy gradient -- kurt's name on it
 
 ------------------
 Categorising games
