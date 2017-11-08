@@ -27,8 +27,8 @@ Look for papers on:
 ------------------
 Categorising games
 ------------------
-Puzzle game characteristic -- movable objects in level
-Look very specifically into game characteristics
+- Puzzle game characteristic detectable at runtime -- might be if there are movable objects in level
+- Look very specifically into game characteristics visible in code
 
 -------------------
 Possible approaches
@@ -69,8 +69,8 @@ Dialing back to try if it works at all
 - How to represent the state
 	- Deictic -- limit visible space to reduce state space and introduce stochasticity
 
-Learn to land the rocket game as a trial
-Taking sample apparently takes zero time, so take advantage of that
+-Learn to land the rocket game as a trial
+-Taking sample apparently takes zero time, so take advantage of that
 
 ------------
 TODO
@@ -80,4 +80,3 @@ TODO
 	- Collect experience
 	- Try solving things
 - Continue assigning categories to games
-
