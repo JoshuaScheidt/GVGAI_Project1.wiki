@@ -1,8 +1,8 @@
 # Meeting Minutes - Project Group 8 #
 
-Location:&nbsp;    
+Location:&nbsp; Kurt's office (SSK)    
 Date:&emsp;&emsp; 08 November 2017   
-Time:&emsp;&emsp;    
+Time:&emsp;&emsp; 14:30 - 15:00
 --- 
 
 ## Attendance   
