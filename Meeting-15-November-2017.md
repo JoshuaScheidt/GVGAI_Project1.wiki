@@ -9,7 +9,6 @@ Time:&emsp;&emsp; 14:30 - 15:00
 - Joshua Scheidt
 - Marciano Geijselaers
 - Timo Raff
-- Max Meijers
 - Simon Craenen
 - Kurt Driessens
 
