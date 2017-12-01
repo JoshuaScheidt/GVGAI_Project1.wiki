@@ -7,4 +7,5 @@ This page shows all the previous meetings. To find any of the corresponding minu
 [Meeting with Mark, Kurt and Jialin liu on October 27](https://github.com/JHHScheidt/GVGAI_Project1/wiki/Meeting-27-October-2017)   
 [Meeting with Kurt on November 8](https://github.com/JHHScheidt/GVGAI_Project1/wiki/Meeting-8-November-2017)   
 [Meeting Discord on November 12](https://github.com/JHHScheidt/GVGAI_Project1/wiki/Meeting-12-November-2017)
+
 [Meeting with Mark on December 1](https://github.com/JHHScheidt/GVGAI_Project1/wiki/Meeting-1-December-2017)
