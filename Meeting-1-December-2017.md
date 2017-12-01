@@ -2,7 +2,7 @@
 
 Location:&nbsp; Discord    
 Date:&emsp;&emsp; 1 December 2017   
-Time:&emsp;&emsp; 9:32 - 
+Time:&emsp;&emsp; 9:32 - 10:06
 --- 
 
 ## Attendance   
@@ -12,14 +12,7 @@ Time:&emsp;&emsp; 9:32 -
 - Max Meijers
 - Simon Craenen (late)
 
-## Agenda Questions
-- How are we going to continue from the last meeting on?
-
-## Agenda notes:   
-Focus completely on the new method from Kurt.
-Create data from random movement and tree searching
-
-## Discussion:
+## Meeting:
 Explanation of how approach works
 - Autoencoder, how many hidden layers do we need..?
     - Three values feel as too little
@@ -34,7 +27,6 @@ Explanation of how approach works
     - Might want to switch back to it
 
 - Problem with square distance going to origin
-    - 
     - Maybe rewrite on our own
         - Send email, include Mark in CC
         - With already modified code, working, to push the process along
@@ -75,3 +67,12 @@ Explanation of how approach works
             - Is a policy network, instead of value network we have now
         - MCTS already used to gather data, so extend this
         
+- Aachen cluster?
+    - Simply used for optimising weights
+    - Can put computations onto alllllll CPUs on the cluster if multi-core
+
+- Report period 2?
+    - Not necessarily now, but it's good to write things down before we forget
+        - Problems we run into
+        - Choices we make to get around them
+        - Possible future research ideas
