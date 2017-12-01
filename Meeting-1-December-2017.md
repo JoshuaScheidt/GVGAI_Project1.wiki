@@ -1,16 +1,18 @@
 # Meeting Minutes - Project Group 8 #
 
-Location:&nbsp; Discord    
+Location:&nbsp; 2.002
 Date:&emsp;&emsp; 1 December 2017   
 Time:&emsp;&emsp; 9:32 - 10:06
 --- 
 
 ## Attendance   
+- Mark Winands
 - Joshua Scheidt
 - Marciano Geijselaers
-- Timo Raff (late)
 - Max Meijers
 - Simon Craenen (late)
+
+Absent: Timo Raff (overslept)
 
 ## Meeting:
 Explanation of how approach works
@@ -32,10 +34,7 @@ Explanation of how approach works
         - With already modified code, working, to push the process along
 
 - Accuracy still poor
-    - Don't know how many 
-    - 
-
-- Plan for final___
+    - Don't know how many nodes needed
 
 - Connection between Java and Python
     - Maven?
@@ -46,13 +45,13 @@ Explanation of how approach works
 - If needed, go from model <s,a,s',r> to <s,a,s,a>
 
 - Accuracy between 0.24 and 0.33.
-    - Not bad, but...
+    - Not bad, but...:
     - Mostly zeros and 121 in a few places.
 
 - Gradient normalisation: DEFINITELY something to implement!
     - Have to be used to prevent "flying off the rails" of the values
 
-- Sofmax, possible approach for
+- Softmax, possible approach for action choice.
     - All possible actions sum to 1 -> choose best from these
 
 - We're using regression, but that's expensive!
